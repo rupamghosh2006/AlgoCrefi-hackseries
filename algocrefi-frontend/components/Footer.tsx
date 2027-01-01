@@ -143,7 +143,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div style={{ ...col(0.3), borderTop: "1px solid rgba(255,255,255,0.06)", paddingTop: 24, display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12 }}>
           <span style={{ fontFamily: "Inter,sans-serif", fontSize: 12, color: "rgba(255,255,255,0.25)" }}>
-            © 2026 AlgoCrefi · MIT License
+            © 2027 AlgoCrefi · MIT License
           </span>
           <span style={{ fontFamily: "Inter,sans-serif", fontSize: 12, color: "rgba(255,255,255,0.25)" }}>
             Algorand Testnet · App ID: 758675636
